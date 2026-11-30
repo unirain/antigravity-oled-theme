@@ -57,10 +57,24 @@ node sync.mjs pull
 - 自动拉取 `~/.gemini/antigravity/codex-theme/user/{config.json,custom.css,custom.js}`
 - 自动清空 `sshHosts` 字段，避免将私密主机名误提交至公开仓库
 
+## iTerm2 配套配色
+
+仓库已内置同色系的 iTerm2 配色文件 [`iterm2/Antigravity-OLED.itermcolors`](iterm2/Antigravity-OLED.itermcolors)：
+
+- **核心映射**：纯黑背景 `#000000` · 亮白正文 `#EDEDED` · 暖琥珀金粗体/光标/Yellow `#FDB76B` · 冷钢蓝 Blue/Link `#8EB2DC` · 暗蓝选区 `#0D1B2A` / 冰蓝选中字 `#B8D4F8` · 弱灰边框/Bright Black `#5C6575`
+- **导入方式**（二选一）：
+  1. 在仓库根目录执行 `open iterm2/Antigravity-OLED.itermcolors`（或双击该文件），自动导入 iTerm2；
+  2. 打开 iTerm2 `Settings → Profiles → Colors → Color Presets... → Import...` 选择该文件，随后在 `Color Presets...` 中选中 **Antigravity-OLED**。
+- **推荐同步设置（还原 1:1 极客观感）**：
+  - `Settings → Profiles → Colors`：勾选 **Use custom color for bold text**（让终端默认粗体直接渲染为暖琥珀金 `#FDB76B`）。
+  - `Settings → Profiles → Text`：字体选择 **`Maple Mono NF CN`**（建议 `13pt`–`14pt`，取消勾选 `Use ligatures`），终端内中英混排表格与 ASCII/Unicode 架构图即可保持 2:1 严格对齐。
+
 ## 文件结构
 
 ```text
 antigravity-oled-theme/
+├── iterm2/
+│   └── Antigravity-OLED.itermcolors  # iTerm2 同色系 OLED 纯黑高对比配色预设
 ├── user/
 │   ├── config.json   # 分区字体、模块开关、额度样式与字号变量
 │   ├── custom.css    # OLED 纯黑画布、冷暖配色、极客暗蓝气泡与 2:1 像素网格样式
